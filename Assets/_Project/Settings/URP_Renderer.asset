@@ -59,7 +59,7 @@ MonoBehaviour:
   m_TileOnlyMode: 0
 --- !u!114 &8999129449429694057
 MonoBehaviour:
-  m_ObjectHideFlags: 0
+  m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -69,5 +69,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d01caafff44488387be03d7bbf1068b, type: 3}
   m_Name: "Contours dessin\xE9s"
   m_EditorClassIdentifier: Game.Runtime::Game.Rendering.HandDrawnOutlineRendererFeature
-  m_Active: 1
+  m_Active: 0
   outlineMaterial: {fileID: 2100000, guid: 1a2265aab29e103489a52e2ed2d69fdb, type: 2}

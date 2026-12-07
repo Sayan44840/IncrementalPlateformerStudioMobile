@@ -164,19 +164,17 @@ Si tu modifies un prefab, **tous** ses exemplaires dans la scène changent.
 
 ## 4. Remplacer les visuels
 
-### Effet de contours dessinés (post-traitement)
+### Contours dessinés du personnage et des clones
 
-L'effet de contours tremblants utilise la profondeur et les normales des objets 3D. Il est réglable avec un **Volume URP**.
+Le trait animé est appliqué aux **sprites** du joueur et des clones. Il suit leur transparence et les changements de couleur à l'intérieur du dessin. Il ne dessine pas de contours sur tout le niveau.
 
-1. Attends que Unity ait fini de compiler les scripts.
-2. Dans la barre du haut, clique **Tools → Game → Installer les contours dessinés**. Cette commande ajoute l'effet au Renderer URP et crée le profil `HandDrawnOutlineProfile`.
-3. Dans la scène `Main`, crée un objet vide avec **GameObject → Volume → Global Volume**.
-4. Dans l'Inspector du Volume, glisse `Assets/_Project/Data/Config/HandDrawnOutlineProfile.asset` dans **Profile**.
-5. Dans la hiérarchie, sélectionne **Main Camera**. Dans son composant **Universal Additional Camera Data**, coche **Render Post-processing**. Cette option est désactivée dans la scène `Main` du projet.
-6. Lance **Play** et regarde la fenêtre **Game**. Ajuste la couleur, l'épaisseur, les seuils et le tremblement dans le profil du Volume.
-7. Vérifie la Console : aucune erreur rouge ne doit apparaître.
+1. Dans la scène `Main`, vérifie que l'objet **Global Volume** utilise `Assets/_Project/Data/Config/HandDrawnOutlineProfile.asset`.
+2. Le matériau des sprites `Player`, `Clone` et `Clone_Champion` est déjà réglé. Garde le composant **Hand Drawn Boiling Sprite** sur l'objet `Visual` de ces prefabs.
+3. Lance **Play** et regarde la fenêtre **Game**. Le trait noir suit le bord opaque du personnage et les contrastes de couleur de son dessin.
+4. Dans le profil du Volume, règle **Outline Thickness**, **Depth Sensitivity** (seuil de transparence), **Normal Sensitivity** (détails de couleur), **Jitter FPS** et **Jitter Strength**.
+5. Vérifie la Console : aucune erreur rouge ne doit apparaître.
 
-Le tremblement est actualisé par poses (8 FPS par défaut), même si le jeu tourne à 60 images par seconde. Une valeur de bruit plus grande crée des irrégularités plus visibles. Sur mobile, commence avec une épaisseur entre 1 et 2 pixels.
+Le bruit change de pose à 8 FPS par défaut. **Noise Scale** contrôle la fréquence des irrégularités. **Thickness Variation** rend le trait moins régulier. L'épaisseur et le tremblement sont exprimés en pixels de l'image source du sprite.
 
 ### Sprites 2D (personnage, clones, fonds)
 1. Mets ton image dans `Assets/_Project/Art/Characters` (ou `Art/Backgrounds`).

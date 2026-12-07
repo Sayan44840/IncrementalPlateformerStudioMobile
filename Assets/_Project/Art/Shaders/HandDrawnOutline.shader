@@ -59,7 +59,13 @@ Shader "Hidden/Game/HandDrawnOutline"
                 float2 uv = input.texcoord;
                 float4 sceneColor = SAMPLE_TEXTURE2D_X(_BlitTexture, sampler_LinearClamp, uv);
 
-                float2 noiseUV = uv * _NoiseScale + _JitterTime * float2(0.754, 1.137);
+                // Change complètement de motif à chaque pose, au lieu de faire glisser le bruit.
+                // Cela donne un vrai changement de dessin à 8-12 images par seconde.
+                float frame = floor(_JitterTime);
+                float2 frameOffset = float2(
+                    Hash21(float2(frame, 17.17)),
+                    Hash21(float2(frame, 91.73))) * 127.0;
+                float2 noiseUV = uv * _NoiseScale + frameOffset;
                 float noise = ValueNoise(noiseUV);
                 float wobble = (noise * 2.0 - 1.0) * _JitterStrength;
                 float widthNoise = ValueNoise(noiseUV * 0.73 + 19.7) * 2.0 - 1.0;
@@ -84,7 +90,9 @@ Shader "Hidden/Game/HandDrawnOutline"
                     float2 direction = directions[i];
                     float2 tangent = float2(-direction.y, direction.x);
                     float localJitter = ValueNoise(noiseUV + direction * 3.1) * 2.0 - 1.0;
-                    float2 offset = (direction * radius + tangent * (wobble + localJitter * _JitterStrength)) * texel;
+                    // Déplacement radial visible, avec une composante tangentielle plus discrète.
+                    float jitteredRadius = max(0.35, radius + localJitter * _JitterStrength);
+                    float2 offset = (direction * jitteredRadius + tangent * (wobble + localJitter * _JitterStrength) * 0.45) * texel;
                     float2 sampleUV = uv + offset;
 
                     float sampleDepth = EyeDepth(sampleUV);

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8334668878570906661}
   - component: {fileID: 5148771633226845961}
   - component: {fileID: 1298288076561135993}
+  - component: {fileID: 8721094823820027130}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -59,7 +60,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: 2100000, guid: 5a8bf16c6dbb4a1db77bb125db2d217a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -115,6 +116,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8721094823820027130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 165749814324819110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a152a5cc674ce48240c3113fd8d990, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game.Runtime::Game.Rendering.HandDrawnBoilingSprite
+  spriteRenderer: {fileID: 5148771633226845961}
 --- !u!1 &8087898580533434500
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.RenderGraphModule;
-using UnityEngine.Rendering.RenderGraphModule.Util;
 using UnityEngine.Rendering.Universal;
 
 namespace Game.Rendering
@@ -46,6 +45,12 @@ namespace Game.Rendering
 
         private sealed class OutlinePass : ScriptableRenderPass
         {
+            private sealed class PassData
+            {
+                public TextureHandle source;
+                public Material material;
+            }
+
             private static readonly int ColorId = Shader.PropertyToID("_OutlineColor");
             private static readonly int ThicknessId = Shader.PropertyToID("_OutlineThickness");
             private static readonly int DepthSensitivityId = Shader.PropertyToID("_DepthSensitivity");
@@ -56,6 +61,11 @@ namespace Game.Rendering
             private static readonly int ThicknessVariationId = Shader.PropertyToID("_ThicknessVariation");
 
             private Material material;
+
+            private static void ExecutePass(PassData data, RasterGraphContext context)
+            {
+                Blitter.BlitTexture(context.cmd, data.source, new Vector4(1f, 1f, 0f, 0f), data.material, 0);
+            }
 
             public void Setup(Material targetMaterial, HandDrawnOutlineVolume settings)
             {
@@ -91,25 +101,16 @@ namespace Game.Rendering
                 destinationDesc.msaaSamples = MSAASamples.None;
                 var destination = renderGraph.CreateTexture(destinationDesc);
 
-                var properties = new MaterialPropertyBlock();
-                // Les valeurs sont copiées pour que chaque passe/caméra conserve ses propres réglages.
-                properties.SetColor(ColorId, material.GetColor(ColorId));
-                properties.SetFloat(ThicknessId, material.GetFloat(ThicknessId));
-                properties.SetFloat(DepthSensitivityId, material.GetFloat(DepthSensitivityId));
-                properties.SetFloat(NormalSensitivityId, material.GetFloat(NormalSensitivityId));
-                properties.SetFloat(JitterTimeId, material.GetFloat(JitterTimeId));
-                properties.SetFloat(JitterStrengthId, material.GetFloat(JitterStrengthId));
-                properties.SetFloat(NoiseScaleId, material.GetFloat(NoiseScaleId));
-                properties.SetFloat(ThicknessVariationId, material.GetFloat(ThicknessVariationId));
-
-                var parameters = new RenderGraphUtils.BlitMaterialParameters(source, destination, material, 0)
+                using (var builder = renderGraph.AddRasterRenderPass<PassData>("Contours dessinés", out var passData))
                 {
-                    propertyBlock = properties
-                };
-                // Déclare ces lectures au Render Graph : les shaders les lisent via les textures URP globales.
-                var builder = renderGraph.AddBlitPass(parameters, "Contours dessinés", returnBuilder: true);
-                builder.UseTexture(depth, AccessFlags.Read);
-                builder.UseTexture(normals, AccessFlags.Read);
+                    passData.source = source;
+                    passData.material = material;
+                    builder.UseTexture(source, AccessFlags.Read);
+                    builder.UseTexture(depth, AccessFlags.Read);
+                    builder.UseTexture(normals, AccessFlags.Read);
+                    builder.SetRenderAttachment(destination, 0, AccessFlags.Write);
+                    builder.SetRenderFunc(static (PassData data, RasterGraphContext context) => ExecutePass(data, context));
+                }
                 resources.cameraColor = destination;
             }
         }

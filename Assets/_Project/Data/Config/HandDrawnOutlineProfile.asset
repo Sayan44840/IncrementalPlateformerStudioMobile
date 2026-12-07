@@ -1,5 +1,45 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-475003092811236280
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 491e36a4a8ba40bf9bf01f2b34ce23b6, type: 3}
+  m_Name: HandDrawnOutlineVolume
+  m_EditorClassIdentifier: Game.Runtime::Game.Rendering.HandDrawnOutlineVolume
+  active: 1
+  enabledEffect:
+    m_OverrideState: 1
+    m_Value: 1
+  outlineColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+  outlineThickness:
+    m_OverrideState: 1
+    m_Value: 2.5
+  depthSensitivity:
+    m_OverrideState: 1
+    m_Value: 0.02
+  normalSensitivity:
+    m_OverrideState: 1
+    m_Value: 0.18
+  jitterFPS:
+    m_OverrideState: 1
+    m_Value: 8
+  jitterStrength:
+    m_OverrideState: 1
+    m_Value: 2
+  noiseScale:
+    m_OverrideState: 1
+    m_Value: 14
+  thicknessVariation:
+    m_OverrideState: 1
+    m_Value: 0.22
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13,4 +53,4 @@ MonoBehaviour:
   m_Name: HandDrawnOutlineProfile
   m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.VolumeProfile
   components:
-  - {fileID: 0}
+  - {fileID: -475003092811236280}

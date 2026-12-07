@@ -53,6 +53,9 @@ namespace Game.Editor
                 feature.SetMaterial(material);
             }
 
+            // Le contour animé est maintenant dessiné par les matériaux des sprites, pas sur l'image entière.
+            feature.SetActive(false);
+
             var profile = AssetDatabase.LoadAssetAtPath<VolumeProfile>(ProfilePath);
             if (profile == null)
             {
@@ -68,7 +71,7 @@ namespace Game.Editor
             EditorUtility.SetDirty(profile);
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
-            EditorUtility.DisplayDialog("Contours dessinés installés", "La Renderer Feature et le profil Volume sont prêts. Ajoute un Volume global dans la scène Main et assigne HandDrawnOutlineProfile.", "OK");
+            EditorUtility.DisplayDialog("Contours dessinés installés", "Le profil Volume contrôle maintenant les contours animés du joueur et des clones. Le contour plein écran est désactivé.", "OK");
         }
     }
 }
