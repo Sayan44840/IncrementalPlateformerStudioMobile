@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b7dcb9f06d14c6c41b028b9cd830d674
+guid: 053deb0fa8c9bfa4eb573fe767cfb798
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1523566082889983028
-    second: BKG_Back_Test-2_0
+      213: -8760336021187588365
+    second: BKG_Mid_Test-3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BKG_Back_Test-2_0
+      name: BKG_Mid_Test-3_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 7395
-        height: 3937
+        width: 6784
+        height: 4435
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 434ad7ab74bc42510800000000000000
-      internalID: 1523566082889983028
+      spriteID: 3fe0e009dc80d6680800000000000000
+      internalID: -8760336021187588365
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BKG_Back_Test-2_0: 1523566082889983028
+      BKG_Mid_Test-3_0: -8760336021187588365
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
