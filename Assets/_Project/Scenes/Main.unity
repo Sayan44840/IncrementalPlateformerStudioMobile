@@ -507,7 +507,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -56536450156713824, guid: 95e0695f5716b2747aaabd4cb91cb723, type: 3}
+  m_Sprite: {fileID: 1523566082889983028, guid: b7dcb9f06d14c6c41b028b9cd830d674, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2289,7 +2289,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 479779991}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -9565,9 +9565,9 @@ Transform:
   m_GameObject: {fileID: 1996855554}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 8, y: 4, z: 30}
-  m_LocalScale: {x: 110, y: 14, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 8, y: 7.8, z: 30}
+  m_LocalScale: {x: 1.22, y: 0.7595484, z: 0.01109091}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 430205043}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -9620,7 +9620,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 2fffe8541314ec244a0bd3af2e5ebd00, type: 3}
+  m_Sprite: {fileID: 3345794111562099176, guid: cdd887da9c7825d4697e2a3e1109c9aa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
