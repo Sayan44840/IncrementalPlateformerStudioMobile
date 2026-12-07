@@ -453,8 +453,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 8, y: 12, z: 60}
-  m_LocalScale: {x: 160, y: 60, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.69, y: 1.3601338, z: 0.010562501}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 430205043}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -507,7 +507,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 2fffe8541314ec244a0bd3af2e5ebd00, type: 3}
+  m_Sprite: {fileID: -56536450156713824, guid: 95e0695f5716b2747aaabd4cb91cb723, type: 3}
   m_Color: {r: 0.55, g: 0.7, b: 0.9, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1285,7 +1285,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 2, y: 0, z: 0.02}
 --- !u!1001 &206937997
 PrefabInstance:
   m_ObjectHideFlags: 0
