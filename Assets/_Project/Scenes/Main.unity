@@ -1230,7 +1230,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.6, g: 0.75, b: 0.95, a: 1}
+  m_BackGroundColor: {r: 0.0627451, g: 0.1019608, b: 0.2078431, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -1253,7 +1253,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 200
-  field of view: 20
+  field of view: 30
   orthographic: 0
   orthographic size: 10
   m_Depth: 0
@@ -1280,7 +1280,7 @@ Transform:
   m_GameObject: {fileID: 163403629}
   serializedVersion: 2
   m_LocalRotation: {x: 0.017452406, y: 0, z: 0, w: 0.9998477}
-  m_LocalPosition: {x: -1, y: 3.05, z: -24}
+  m_LocalPosition: {x: -1, y: 3.55, z: -24}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2339,7 +2339,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 2fffe8541314ec244a0bd3af2e5ebd00, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.48, g: 0.57, b: 0.74, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -3783,13 +3783,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 563787122}
     m_Modifications:
+    - target: {fileID: 1038024707248699580, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.7129
+      objectReference: {fileID: 0}
+    - target: {fileID: 1038024707248699580, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.39
+      objectReference: {fileID: 0}
     - target: {fileID: 5184463981469883295, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
       propertyPath: m_LocalScale.x
       value: 69.3628
       objectReference: {fileID: 0}
     - target: {fileID: 5184463981469883295, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.8905
+      value: 2.696042
       objectReference: {fileID: 0}
     - target: {fileID: 5184463981469883295, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3797,7 +3805,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5184463981469883295, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.96
+      value: -1.51
       objectReference: {fileID: 0}
     - target: {fileID: 5184463981469883295, guid: dd28777594f24324a98dd27eba4e9d87, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3906,8 +3914,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1.2
+  m_Color: {r: 0.74, g: 0.83, b: 1, a: 1}
+  m_Intensity: 0.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -7905,7 +7913,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 0, y: 3, z: -24}
+  FollowOffset: {x: 0, y: 3.5, z: -24}
 --- !u!114 &1579411060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7930,7 +7938,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 20
+    FieldOfView: 30
     OrthographicSize: 10
     NearClipPlane: 0.3
     FarClipPlane: 200
@@ -7958,7 +7966,7 @@ Transform:
   m_GameObject: {fileID: 1579411058}
   serializedVersion: 2
   m_LocalRotation: {x: 0.017452406, y: 0, z: 0, w: 0.9998477}
-  m_LocalPosition: {x: -1, y: 3.05, z: -24}
+  m_LocalPosition: {x: -1, y: 3.55, z: -24}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
