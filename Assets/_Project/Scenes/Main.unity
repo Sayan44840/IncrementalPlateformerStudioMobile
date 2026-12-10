@@ -1201,7 +1201,7 @@ SpriteRenderer:
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4721886627110784826, guid: 9574e3f7982a4ba48841dde7be008f9d, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7484276, g: 0.7484276, b: 0.7484276, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -7862,7 +7862,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1002468108}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -7871,7 +7871,7 @@ Transform:
   - {fileID: 1533893343}
   - {fileID: 1309029505}
   - {fileID: 1891841638}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1736247708}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1010089373
 PrefabInstance:
@@ -12934,7 +12934,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1642495111}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -12942,7 +12942,7 @@ Transform:
   - {fileID: 1968161400}
   - {fileID: 1153813404}
   - {fileID: 991447629}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2082243885}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1647435490
 PrefabInstance:
@@ -13381,6 +13381,7 @@ Transform:
   - {fileID: 484533907}
   - {fileID: 289167392}
   - {fileID: 996859601}
+  - {fileID: 1002468109}
   m_Father: {fileID: 980427825}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1745999844
@@ -15645,6 +15646,7 @@ Transform:
   - {fileID: 1013521126}
   - {fileID: 1014395386}
   - {fileID: 815313458}
+  - {fileID: 1642495112}
   m_Father: {fileID: 980427825}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2105912127
@@ -17749,8 +17751,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 892116759}
   - {fileID: 980427825}
-  - {fileID: 1642495112}
-  - {fileID: 1002468109}
   - {fileID: 430205043}
   - {fileID: 138052773}
   - {fileID: 1455686979}
