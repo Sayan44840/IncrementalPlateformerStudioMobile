@@ -744,7 +744,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
+      propertyPath: dashColor.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
+      propertyPath: dashColor.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
+      propertyPath: dashColor.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5839048915140449187, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
       propertyPath: m_LocalScale.x
@@ -790,7 +802,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7120485104967338412, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
