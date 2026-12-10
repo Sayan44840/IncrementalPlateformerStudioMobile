@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6e46e21e08d1faf449d9f424a188fe24, type: 3}
   m_Name: PlayerMovement
   m_EditorClassIdentifier: Game.Runtime::Game.Player.PlayerMovementConfig
-  moveSpeed: 7
+  moveSpeed: 7.5
   acceleration: 70
   deceleration: 80
   airControl: 0.75
@@ -20,8 +20,10 @@ MonoBehaviour:
   jumpCutGravityMultiplier: 2.5
   coyoteTime: 0.15
   inputBufferTime: 0.18
+  airJumpHeight: 2
   gravityScale: 2.5
   maxFallSpeed: 22
+  glideFallSpeed: 2.5
   wallSlideSpeed: 2
   wallJumpHeight: 2.2
   wallJumpPush: 7.5
@@ -29,3 +31,4 @@ MonoBehaviour:
   dashSpeed: 20
   dashDuration: 0.15
   dashCooldown: 0.1
+  upDashMomentumKept: 0.4
