@@ -535,6 +535,7 @@ MonoBehaviour:
   - {fileID: 3320587148140033693}
   - {fileID: 2197822828236444331}
   - {fileID: -8226194691459691142}
+  - {fileID: 1100171595050340051}
 --- !u!114 &583163600161801969
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -724,6 +725,46 @@ MonoBehaviour:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
+--- !u!114 &1100171595050340051
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 491e36a4a8ba40bf9bf01f2b34ce23b6, type: 3}
+  m_Name: HandDrawnOutlineVolume
+  m_EditorClassIdentifier: Game.Runtime::Game.Rendering.HandDrawnOutlineVolume
+  active: 1
+  enabledEffect:
+    m_OverrideState: 1
+    m_Value: 0
+  outlineColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+  outlineThickness:
+    m_OverrideState: 1
+    m_Value: 1.5
+  depthSensitivity:
+    m_OverrideState: 1
+    m_Value: 0.02
+  normalSensitivity:
+    m_OverrideState: 1
+    m_Value: 0.18
+  jitterFPS:
+    m_OverrideState: 1
+    m_Value: 8
+  jitterStrength:
+    m_OverrideState: 1
+    m_Value: 1.5
+  noiseScale:
+    m_OverrideState: 1
+    m_Value: 14
+  thicknessVariation:
+    m_OverrideState: 1
+    m_Value: 0.22
 --- !u!114 &1886584608755640622
 MonoBehaviour:
   m_ObjectHideFlags: 3
