@@ -64,6 +64,18 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_198a4b13129b4b82a0e20ce9b3998906_Texture_1_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_688da5598cab44af9e4a47a812660c18_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: e695563b617107e40a745a0e168c2336, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_db6bb365ff4443ab978fc42881992d58_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: a344d76e6a69750438156014e354ec7b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -114,7 +126,7 @@ Material:
     - _QueueOffset: 0
     - _ReceiveFog: 1
     - _ReceiveShadows: 1
-    - _Saturation: -6.8
+    - _Saturation: 1
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smoothness: 0.5
@@ -131,9 +143,10 @@ Material:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _ColorMax: {r: 1, g: 0, b: 0, a: 1}
     - _ColorMin: {r: 0, g: 0.27487177, b: 1, a: 1}
+    - _ColorVariations: {r: 0.06, g: 0.06, b: 0.06, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Tint: {r: 0, g: 0, b: 0, a: 1}
+    - _Tint: {r: 0.028046153, g: 1, b: 0.015723169, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &9176609363424956508
