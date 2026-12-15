@@ -104,7 +104,7 @@ Material:
     - _BumpScale: 1
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
-    - _Color_Treshold: 0.53
+    - _Color_Treshold: 3.51
     - _Cull: 2
     - _Cutoff: 0.5
     - _DetailAlbedoMapScale: 1
@@ -124,7 +124,7 @@ Material:
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Metallic: 0
-    - _Normal_Treshold: 1.19
+    - _Normal_Treshold: 0.93
     - _OVERLAY: 1
     - _OcclusionStrength: 1
     - _Outline_Color: 1
