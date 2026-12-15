@@ -108,6 +108,7 @@ Material:
     - _BumpScale: 1
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
+    - _ColorVariations: 0.002
     - _Cull: 2
     - _Cutoff: 0.5
     - _DetailAlbedoMapScale: 1
@@ -119,6 +120,7 @@ Material:
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Hue: 0
+    - _Metal: 0
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.005
@@ -126,7 +128,8 @@ Material:
     - _QueueOffset: 0
     - _ReceiveFog: 1
     - _ReceiveShadows: 1
-    - _Saturation: 1
+    - _Rough: -6.53
+    - _Saturation: 12.91
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smoothness: 0.5
@@ -146,7 +149,7 @@ Material:
     - _ColorVariations: {r: 0.06, g: 0.06, b: 0.06, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Tint: {r: 0.028046153, g: 1, b: 0.015723169, a: 1}
+    - _Tint: {r: 0.16552496, g: 0, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &9176609363424956508

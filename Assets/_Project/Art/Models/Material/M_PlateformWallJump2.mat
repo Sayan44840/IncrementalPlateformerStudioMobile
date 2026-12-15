@@ -51,15 +51,18 @@ Material:
     m_Ints: []
     m_Floats:
     - _Brightness: 0
+    - _ColorVariations: 0.002
+    - _Metal: 0
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Saturation: 1
+    - _Rough: 0
+    - _Saturation: 77.7
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
     - _XRMotionVectorsPass: 1
     m_Colors:
-    - _ColorVariations: {r: 0.06, g: 0.06, b: 0.06, a: 0}
-    - _Tint: {r: 0.6582943, g: 1, b: 0, a: 1}
+    - _ColorVariations: {r: 0.03, g: 0.03, b: 0.03, a: 0}
+    - _Tint: {r: 0.42376804, g: 0, b: 1, a: 0.96862745}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &2421446640882257175
