@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a53c9385ab0c5a14699d1b8ade1063e4
+guid: 19ee11f4cb4288d43873eb46f5feb7c3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5165625629864644653
-    second: FG_gauche - 5_0
+      213: -6897858509850479551
+    second: FG_droite_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FG_gauche - 5_0
+      name: FG_droite_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1976
-        height: 5286
+        width: 2222
+        height: 2875
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3dfa349bbd20058b0800000000000000
-      internalID: -5165625629864644653
+      spriteID: 144f4715b32e540a0800000000000000
+      internalID: -6897858509850479551
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FG_gauche - 5_0: -5165625629864644653
+      FG_droite_0: -6897858509850479551
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
