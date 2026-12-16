@@ -33,7 +33,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Texture2D:
-        m_Texture: {fileID: 2800000, guid: da9af205f7db54d4a8353b5f857780e9, type: 3}
+        m_Texture: {fileID: 2800000, guid: 68ab155794f6e18479759c280bbe66ee, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Texture_Color:
@@ -59,7 +59,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough: 0
-    - _Saturation: 1.5
+    - _Saturation: 2.28
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Step1: 0.7
@@ -69,7 +69,7 @@ Material:
     - _UV_Rotate: 0
     - _WritesColor: 1
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 0.9563407, b: 0.73899364, a: 1}
     - _Tint: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
