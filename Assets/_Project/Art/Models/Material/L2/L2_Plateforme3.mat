@@ -59,7 +59,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough: 0
-    - _Saturation: 2.38
+    - _Saturation: 1.25
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Step1: 0.7
@@ -70,7 +70,7 @@ Material:
     - _WritesColor: 1
     - _XRMotionVectorsPass: 1
     m_Colors:
-    - _Color: {r: 0.7274085, g: 0.8616352, b: 0.67467654, a: 1}
+    - _Color: {r: 0.8336838, g: 0.8627451, b: 0.6745098, a: 1}
     - _Tint: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

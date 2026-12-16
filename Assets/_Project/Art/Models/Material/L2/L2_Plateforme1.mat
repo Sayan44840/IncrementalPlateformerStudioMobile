@@ -126,7 +126,7 @@ Material:
     - _ReceiveFog: 1
     - _ReceiveShadows: 1
     - _Rough: 0
-    - _Saturation: 2.6
+    - _Saturation: 4.35
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smoothness: 0.5
