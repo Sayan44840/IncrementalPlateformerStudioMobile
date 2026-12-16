@@ -68,6 +68,7 @@ Material:
     - _Step4: 0.19
     - _UV_Rotate: 0
     - _WritesColor: 1
+    - _XRMotionVectorsPass: 1
     m_Colors:
     - _Color: {r: 1, g: 0.95686275, b: 0.7372549, a: 1}
     - _Tint: {r: 1, g: 1, b: 1, a: 1}
