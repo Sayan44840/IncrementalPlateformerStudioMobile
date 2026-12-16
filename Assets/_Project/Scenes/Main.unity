@@ -666,14 +666,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1892850588427060575, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -3955695337444227955, guid: bf6b69691104e504887c21e5b9db3c06, type: 3}
-    - target: {fileID: 1892850588427060575, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_SortingOrder
-      value: 5
-      objectReference: {fileID: 0}
     - target: {fileID: 2500091372482837118, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1
@@ -714,88 +706,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2649964079811971434, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: dashColor.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: dashColor.g
-      value: 0.72835004
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: dashColor.r
-      value: 0.21069163
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: normalColor.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: normalColor.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5390604521487489585, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: normalColor.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5839048915140449187, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.41
-      objectReference: {fileID: 0}
-    - target: {fileID: 5839048915140449187, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.41
-      objectReference: {fileID: 0}
-    - target: {fileID: 5839048915140449187, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.41
-      objectReference: {fileID: 0}
-    - target: {fileID: 5839048915140449187, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.84
-      objectReference: {fileID: 0}
-    - target: {fileID: 5839048915140449187, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7120485104967338412, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8328645654863447142, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8339032796070506086, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Height
-      value: 1.2662026
-      objectReference: {fileID: 0}
-    - target: {fileID: 8339032796070506086, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Radius
-      value: 0.6071703
-      objectReference: {fileID: 0}
-    - target: {fileID: 8339032796070506086, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Center.y
-      value: 0.6431013
-      objectReference: {fileID: 0}
-    - target: {fileID: 8339032796070506086, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
-      propertyPath: m_Center.z
-      value: 0.14282972
-      objectReference: {fileID: 0}
     - target: {fileID: 8672823368180233774, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 7120485104967338412, guid: 976233068bbcb9341b4490eaff4d95e5, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
