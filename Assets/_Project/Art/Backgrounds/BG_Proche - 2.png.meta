@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5d4e5ac5cf9e59040be231a804262cf9
+guid: af840215f4f21934cbfef2f8acda9e98
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4074620739269381617
-    second: BG_Proche - 1_0
+      213: -410994177893622692
+    second: BG_Proche - 2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,7 +128,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BG_Proche - 1_0
+      name: BG_Proche - 2_0
       rect:
         serializedVersion: 2
         x: 0
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1fd479e59f5fb8830800000000000000
-      internalID: 4074620739269381617
+      spriteID: c5c95e509fadb4af0800000000000000
+      internalID: -410994177893622692
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BG_Proche - 1_0: 4074620739269381617
+      BG_Proche - 2_0: -410994177893622692
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
