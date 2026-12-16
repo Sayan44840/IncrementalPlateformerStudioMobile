@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: L2_BackgroundPillar
-  m_Shader: {fileID: -6465566751694194690, guid: c33c5cb25ea1284469fc40d123841afc, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: bacecd995bcc4454daa39e17f8511c91, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -26,6 +26,14 @@ Material:
     m_TexEnvs:
     - _SampleTexture2D_688da5598cab44af9e4a47a812660c18_Texture_1_Texture2D:
         m_Texture: {fileID: 2800000, guid: e695563b617107e40a745a0e168c2336, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_af390af747554d298f277a32e14db22f_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: e695563b617107e40a745a0e168c2336, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2D:
+        m_Texture: {fileID: 2800000, guid: 1f87d19de348f234da3bc9d1d4d62460, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Texture_Color:
@@ -54,7 +62,14 @@ Material:
     - _Saturation: 1.5
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Step1: 0.7
+    - _Step2: 0.45
+    - _Step3: 0.35
+    - _Step4: 0.19
+    - _UV_Rotate: 0
+    - _WritesColor: 1
     m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _Tint: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
