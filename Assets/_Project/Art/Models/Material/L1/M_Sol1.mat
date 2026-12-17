@@ -143,7 +143,7 @@ Material:
     - _Step3: 0.35
     - _Step4: 0.19
     - _Surface: 0
-    - _UV_Offset_X: 1.53
+    - _UV_Offset_X: 1
     - _UV_Offset_Y: 1
     - _UV_Rotate: 0
     - _UV_Tiling_X: 0
