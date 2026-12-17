@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: crystalplateforme
-  m_Shader: {fileID: -6465566751694194690, guid: c33c5cb25ea1284469fc40d123841afc, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: bacecd995bcc4454daa39e17f8511c91, type: 3}
   m_Parent: {fileID: 2100000, guid: 905802867b0dab14abf3dacd7d2682e6, type: 2}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -24,6 +24,10 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _Texture2D:
+        m_Texture: {fileID: 2800000, guid: 89022e68e0cd00449b9f199486731c53, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Texture_Color:
         m_Texture: {fileID: 2800000, guid: 89022e68e0cd00449b9f199486731c53, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -31,7 +35,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Bright: 4.41
-    - _Saturation: 1.5
+    - _Saturation: 3.72
     m_Colors:
     - _Tint: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []

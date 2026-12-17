@@ -1,0 +1,3 @@
+C:\Users\archi\Desktop\Workshop Incremental Plateformer\Le projet de Fin d'AnnEE\IncrementalPlateformerStudioMobile\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\archi\Desktop\Workshop Incremental Plateformer\Le projet de Fin d'AnnEE\IncrementalPlateformerStudioMobile\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\FramePacing\CMakeLists.txt
+C:\Users\archi\Desktop\Workshop Incremental Plateformer\Le projet de Fin d'AnnEE\IncrementalPlateformerStudioMobile\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
