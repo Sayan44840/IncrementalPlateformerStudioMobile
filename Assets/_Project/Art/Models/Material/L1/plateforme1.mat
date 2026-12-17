@@ -62,6 +62,7 @@ Material:
     - _Saturation: 0.48
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smothness: 0
     - _Step1: 0.7
     - _Step2: 0.45
     - _Step3: 0.35
