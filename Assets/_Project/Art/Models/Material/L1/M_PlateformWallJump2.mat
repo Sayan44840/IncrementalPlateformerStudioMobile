@@ -34,6 +34,10 @@ Material:
     - _Step2: 0.45
     - _Step3: 0.35
     - _Step4: 0.19
+    - _UV_Offset_X: 1
+    - _UV_Offset_Y: 1
+    - _UV_Tiling_X: 0
+    - _UV_Tiling_Y: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
