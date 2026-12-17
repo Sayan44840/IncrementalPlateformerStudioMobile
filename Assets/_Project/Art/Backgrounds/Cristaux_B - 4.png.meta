@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0666e98587439344abbc49561c1a0726
+guid: efaf86ca6846ed14a9d0685e9f5abe39
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4862265380249850330
-    second: Cristaux_C - 3_0
+      213: 3986802484294856437
+    second: Cristaux_B - 4_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Cristaux_C - 3_0
+      name: Cristaux_B - 4_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1621
-        height: 1504
+        width: 1427
+        height: 1184
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 62e2786e563c58cb0800000000000000
-      internalID: -4862265380249850330
+      spriteID: 5fe2a0a8cb7f35730800000000000000
+      internalID: 3986802484294856437
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Cristaux_C - 3_0: -4862265380249850330
+      Cristaux_B - 4_0: 3986802484294856437
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
