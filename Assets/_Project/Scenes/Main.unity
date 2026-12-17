@@ -141,7 +141,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 31.78
+      value: 32.68
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1760,7 +1760,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 26.72
+      value: 27.619999
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3610,7 +3610,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 26.67
+      value: 27.57
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3822,7 +3822,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6394487951118832903, guid: b3184317a5ef9a549b702dc750caa9ed, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 30.779999
+      value: 31.679998
       objectReference: {fileID: 0}
     - target: {fileID: 6394487951118832903, guid: b3184317a5ef9a549b702dc750caa9ed, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4470,6 +4470,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3797866783654347238, guid: e8fdc7991de7c954caac966c58a8c1ed, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5240306096146571383, guid: e8fdc7991de7c954caac966c58a8c1ed, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -4647,7 +4651,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5791995208014416717, guid: 84716c4ba02e8214db7c0a6b0eb134f7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 34.02
+      value: 34.92
       objectReference: {fileID: 0}
     - target: {fileID: 5791995208014416717, guid: 84716c4ba02e8214db7c0a6b0eb134f7, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4729,11 +4733,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8454406540670782576, guid: c8ec2b292228ed7498434d8d304f2aa3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.2932
+      value: 4.57
       objectReference: {fileID: 0}
     - target: {fileID: 8454406540670782576, guid: c8ec2b292228ed7498434d8d304f2aa3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.25748
+      value: -0.26
       objectReference: {fileID: 0}
     - target: {fileID: 8454406540670782576, guid: c8ec2b292228ed7498434d8d304f2aa3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -6079,9 +6083,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d941834929ab78c4995729ea39367898, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Game.Runtime::Game.Incremental.Coin
-  order: 1
   visual: {fileID: 0}
-  spinSpeed: 180
+  spinSpeed: 90
   magnetSpeed: 14
 --- !u!64 &950078474
 MeshCollider:
@@ -6098,11 +6101,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -248744275138804133, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
 --- !u!1 &971950112
@@ -6356,7 +6359,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 32.29
+      value: 33.190002
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6511,7 +6514,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 31.2
+      value: 32.1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -7144,9 +7147,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d941834929ab78c4995729ea39367898, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Game.Runtime::Game.Incremental.Coin
-  order: 1
   visual: {fileID: 0}
-  spinSpeed: 180
+  spinSpeed: 90
   magnetSpeed: 14
 --- !u!64 &1048981871
 MeshCollider:
@@ -7163,11 +7165,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -248744275138804133, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
 --- !u!1 &1049125277
@@ -7344,7 +7346,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 32.42
+      value: 33.32
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -7972,7 +7974,7 @@ Transform:
   m_GameObject: {fileID: 1114563954}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.0236788, y: 20.05, z: 0.92}
+  m_LocalPosition: {x: 3.0236788, y: 20.05, z: 3.7}
   m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -8056,6 +8058,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 471383675605086634, guid: 06f68b66b574e2b40ab643b3ab79ee2d, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471383675605086634, guid: 06f68b66b574e2b40ab643b3ab79ee2d, type: 3}
+      propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 896829244729565624, guid: 06f68b66b574e2b40ab643b3ab79ee2d, type: 3}
@@ -10384,9 +10390,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d941834929ab78c4995729ea39367898, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Game.Runtime::Game.Incremental.Coin
-  order: 1
   visual: {fileID: 0}
-  spinSpeed: 180
+  spinSpeed: 90
   magnetSpeed: 14
 --- !u!64 &1400321441
 MeshCollider:
@@ -10403,11 +10408,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -248744275138804133, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
 --- !u!1 &1403927114
@@ -11188,7 +11193,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1697853354611366458, guid: d1cc3dca057d6174683fd89ceefd396c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21.87
+      value: 22.77
       objectReference: {fileID: 0}
     - target: {fileID: 1697853354611366458, guid: d1cc3dca057d6174683fd89ceefd396c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -12072,7 +12077,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 31.805378
+      value: 32.705376
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -13737,11 +13742,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 28.288
+      value: 29.85
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 19.649
+      value: 19.69
       objectReference: {fileID: 0}
     - target: {fileID: 5248734138347661551, guid: cf1b3503d79e0c34e8fcac3cb269bd2a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -13835,15 +13840,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 34.95
+      value: 35.76
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 24.11
+      value: 23.97
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.52
+      value: 0.53
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f46f4887fd3f5dd408ac53c24c16e50e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -14067,7 +14072,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 24.72
+      value: 25.619999
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14141,9 +14146,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d941834929ab78c4995729ea39367898, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Game.Runtime::Game.Incremental.Coin
-  order: 1
   visual: {fileID: 0}
-  spinSpeed: 180
+  spinSpeed: 90
   magnetSpeed: 14
 --- !u!64 &1987210890
 MeshCollider:
@@ -14160,11 +14164,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -248744275138804133, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
 --- !u!1001 &2004683741
@@ -14690,9 +14694,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d941834929ab78c4995729ea39367898, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Game.Runtime::Game.Incremental.Coin
-  order: 1
   visual: {fileID: 0}
-  spinSpeed: 180
+  spinSpeed: 90
   magnetSpeed: 14
 --- !u!64 &2041280654
 MeshCollider:
@@ -14709,11 +14712,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -248744275138804133, guid: 2d00d733c822b7c469e58ee4819d1a48, type: 3}
 --- !u!1 &2082243884

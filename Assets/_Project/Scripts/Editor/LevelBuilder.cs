@@ -281,7 +281,6 @@ namespace Game.Editor
         }
 
         /// <summary>
-        /// Emplacements des pièces (upgrade "Pièces bonus") : la pièce n°k n'apparaît qu'au niveau k.
         /// Placées sur des passages un peu risqués pour récompenser la prise de risque.
         /// </summary>
         static void BuildCoins()
@@ -299,10 +298,6 @@ namespace Game.Editor
             {
                 var c = Place(_coin, group, spots[i]);
                 c.name = $"Coin_{i + 1}";
-                var comp = c.GetComponent<Coin>();
-                comp.order = i + 1;
-                EditorUtility.SetDirty(comp);
-                PrefabUtility.RecordPrefabInstancePropertyModifications(comp);
             }
         }
 
@@ -648,7 +643,6 @@ namespace Game.Editor
                 Upgrade("Upgrade_Streak", "streak", "Série", "+5 % par tour sans mort d'affilée (max +10 % par niveau)", UpgradeEffect.StreakBonus, 0.1f, 120, 1.9, 5),
                 Upgrade("Upgrade_PriceDiscount", "price_discount", "Négociateur", "−5 % sur tous les prix", UpgradeEffect.PriceDiscount, 0.05f, 150, 2.2, 5),
                 Upgrade("Upgrade_OfflineIncome", "offline_income", "Revenu hors ligne", "Les clones gagnent +10 % hors ligne (8 h max)", UpgradeEffect.OfflineIncome, 0.1f, 200, 2.0, 5),
-                Upgrade("Upgrade_Coins", "coins", "Pièces bonus", "+1 pièce sur la boucle (+20 % du tour)", UpgradeEffect.Coins, 1f, 50, 2.0, 5),
                 Upgrade("Upgrade_Magnet", "magnet", "Aimant", "Attire les pièces (de près, puis de loin)", UpgradeEffect.MagnetRange, 2.5f, 150, 2.5, 2),
                 // Clones
                 Upgrade("Upgrade_Clone", "clone", "+1 Clone", "Un fantôme rejoue ton meilleur tour du niveau 1", UpgradeEffect.AddClone, 1f, 50, 1.5, 0, gainText: "+{0} clone"),
