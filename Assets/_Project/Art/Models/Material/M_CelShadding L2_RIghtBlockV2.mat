@@ -30,7 +30,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Saturation: 1.74
+    - _Saturation: 1.18
     m_Colors:
     - _Color: {r: 1, g: 0.95686275, b: 0.7372549, a: 1}
   m_BuildTextureStacks: []
